@@ -32,11 +32,11 @@ public class Main { //Main class
                      System.out.print("Expense Category: ");
                      String category = input.nextLine(); //Creates string variable and stores it as category
 
+                    Expense expense = new Expense(description, amount, category); //Creates Expense object
+
                      System.out.println(); //Creates spacing
                      System.out.println("Expense added:");
-                     System.out.println("Description: " + description); //Summary of added expense
-                     System.out.println("Amount: $" + amount); //Summary of added expense
-                     System.out.println("Category: " + category); //Summary of added expense
+                     System.out.println(expense); //Prints expense information using toString
 
                      break; //Exits switch
             
